@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(120deg, #c81ed7, #1628eb);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.container {
+  background-color: rgba(191, 14, 222, 0.974);
+  padding: 40px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+.newtask {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.newtask input {
+  padding: 0.8rem;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.648);
+  color: wheat;
+  font-size: 18px;
+}
+
+.newtask button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background-color: lightgray;
+  font-size: 18px;
+}
+
+
+#list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.648);
+  color: wheat;
+  border-radius: 6px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+#list li button:hover {
+  transition: all 0.3s ease;
+  transform: translate(-2px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* buttons style */
+
+button {
+  background: #f1f1f1;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #790ec0;
+  color: wheat;
+  transition: all 0.3s ease;
+  transform: translate(-2px) scale(1.09);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* --- Base Styles are assumed to be your provided code --- */
+
+/* --- Tablet and Smaller Laptop Screens (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding: 30px;
+        max-width: 90%;
+    }
+
+    .newtask input,
+    .newtask button,
+    #list li {
+        font-size: 16px;
+        padding: 0.7rem; /* Applies to input and button */
+    }
+    
+    #list li {
+        padding: 6px 10px;
+    }
+}
+
+/* --- for responsiveness ---*/
+
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .newtask {
+        flex-direction: column; /* Stack input and button vertically */
+        gap: 10px;
+    }
+
+    .newtask input,
+    .newtask button {
+        width: 100%; /* Full width for better tapping */
+        font-size: 14px;
+        padding: 0.8rem;
+    }
+
+    /* Disable complex hover effects on touch devices for smoother UX */
+    button:hover,
+    #list li button:hover {
+        transform: none;
+        box-shadow: none;
+        /* Keep basic color change for visual feedback */
+        background: #5d0b94;
+        color: wheat;
+        transition: background 0.2s, color 0.2s; 
+    }
+}
